@@ -1,0 +1,2 @@
+# how-to-identify-design-problems-before-furnishing-a-property
+A professional architectural interior photography shot of an unfurnished residential property being carefully assessed before furniture installation. The scene shows an empty modern living room with visible spatial planning challenges, including awkward room proportions, an obstructed circulation path, poorly positioned electrical outlets,
